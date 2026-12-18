@@ -2,6 +2,7 @@ import type { PictureKey } from "@/components/pictures"
 import { brandLink, brands } from "@/lib/content/brands"
 import type { ContentPage, ContentSection, Faq, LinkItem } from "@/lib/content/model"
 import { problemLink, problems } from "@/lib/content/problems"
+import { seoProblems } from "@/lib/content/problems-seo"
 import { repairServiceLinks, serviceLinks } from "@/lib/content/services"
 import { commercialTypes, homeTypes, typeLink } from "@/lib/content/types"
 import { site } from "@/lib/site"
@@ -371,8 +372,11 @@ export function placeName(area: AreaSeed) {
 }
 
 // The hot-sides guide is mostly about a normal condition, so it is left out of
-// the lists of faults on suburb and region pages.
-const listedFaults = problems.filter((p) => p.slug !== "fridge-hot-on-the-sides")
+// the lists of faults on suburb and region pages. The December 2026 guides
+// (problems-seo.ts) are left out too: adding them to the rotation would swap
+// out fault cards that suburb pages already show, and pages only gain content.
+const seoProblemSlugs = new Set(seoProblems.map((p) => p.slug))
+const listedFaults = problems.filter((p) => p.slug !== "fridge-hot-on-the-sides" && !seoProblemSlugs.has(p.slug))
 
 type AreaText = (name: string, place: string) => string
 
