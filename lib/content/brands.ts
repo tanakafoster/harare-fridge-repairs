@@ -316,7 +316,7 @@ export const brands: BrandRecord[] = [
     cardText: "One of the oldest refrigeration names, with many older fridges and freezers still in service.",
     title: "Kelvinator Fridge Repairs Harare | Older Fridges & Freezers",
     description:
-      "Kelvinator fridge repairs in Harare for Kelvinator double door fridges, single door fridges, chest freezers and upright freezers. Thermostats, compressors, gaskets and regassing at your address. Call 0782 886 252.",
+      "Kelvinator fridge repairs in Harare for double and single door fridges, chest and upright freezers. Thermostats, compressors, gaskets and regassing at home.",
     lead:
       "Kelvinator is one of the oldest names in refrigeration, and Harare still has thousands of Kelvinator fridges and freezers in daily use, many of them decades old. They were built to be repaired, and Harare Fridge Repairs repairs them on site, from the thermostat to the compressor, keeping a good cabinet running rather than sending it to the scrap yard.",
     intro: [
@@ -373,7 +373,7 @@ export const brands: BrandRecord[] = [
     cardText: "Zimbabwe's own fridge and freezer brand, made in Harare and repaired with local parts.",
     title: "Capri Fridge Repairs Harare | Zimbabwean Fridges & Chest Freezers",
     description:
-      "Capri fridge repairs in Harare for Capri double door fridges, single door fridges and chest freezers made in Zimbabwe. Thermostat, relay, compressor, gasket and regassing repairs at your home or shop. Call 0782 886 252.",
+      "Capri fridge repairs in Harare for Capri double door fridges, single door fridges and chest freezers. Thermostat, relay, compressor and regas repairs on site.",
     lead:
       "Capri is Zimbabwe's own appliance brand, and Capri fridges and chest freezers are in homes, tuck shops and churches across Harare. They are simple, locally made and built from standard refrigeration parts, which makes them among the easiest fridges to repair. Harare Fridge Repairs repairs Capri fridges and freezers on site, 24 hours a day.",
     intro: [
@@ -486,7 +486,7 @@ export const brands: BrandRecord[] = [
     cardText: "6th Sense top freezer, bottom freezer and side by side fridges.",
     title: "Whirlpool Fridge Repairs Harare | 6th Sense & Side by Side",
     description:
-      "Whirlpool fridge repairs in Harare for top freezer, bottom freezer and side by side models with 6th Sense controls. Not cooling, defrost, fan, board and ice maker faults repaired at your address. Call 0782 886 252.",
+      "Whirlpool fridge repairs in Harare for top freezer, bottom freezer and side by side 6th Sense models. Cooling, defrost, fan and board faults fixed at home.",
     lead:
       "Whirlpool fridges, from the top freezer models common in Harare kitchens to the large side by sides with ice and water, are reliable machines that occasionally need a knowledgeable technician. Harare Fridge Repairs repairs the Whirlpool range at your home, including the electronic 6th Sense models, 24 hours a day.",
     intro: [
@@ -600,7 +600,7 @@ export const brands: BrandRecord[] = [
     cardText: "Budget fridges, chest freezers and bar fridges, often sold under other names too.",
     title: "Midea Fridge Repairs Harare | Midea Fridges & Freezers",
     description:
-      "Midea fridge repairs in Harare for Midea double door, single door, combi fridges, chest freezers and bar fridges. Not cooling, thermostat, defrost, compressor and gasket faults repaired at home. Call 0782 886 252.",
+      "Midea fridge repairs in Harare for double door, combi and bar fridges and chest freezers. Cooling, thermostat, defrost and compressor faults fixed at home.",
     lead:
       "Midea makes a huge number of the affordable fridges, chest freezers and bar fridges sold in Zimbabwe, under its own name and as the manufacturer behind several other labels. Harare Fridge Repairs repairs Midea fridges and freezers at your address, and because the parts are standard, the repairs are quick and economical.",
     intro: [
@@ -1164,7 +1164,7 @@ export const brands: BrandRecord[] = [
     cardText: "Budget Egyptian fridges and freezers that are simple to repair.",
     title: "White Whale Fridge Repairs Harare | White Whale Fridges & Freezers",
     description:
-      "White Whale fridge repairs in Harare for White Whale double door fridges, single door fridges and chest freezers. Thermostat, relay, defrost, compressor and gasket faults repaired at your address. Call 0782 886 252.",
+      "White Whale fridge repairs in Harare for double door and single door fridges and chest freezers. Thermostat, relay and compressor faults fixed at home.",
     lead:
       "White Whale fridges and freezers from Egypt are sold as budget appliances across Zimbabwe, and there are plenty of them in Harare homes. They are simple and inexpensive to repair. Harare Fridge Repairs repairs White Whale fridges and chest freezers on site, around the clock.",
     intro: [

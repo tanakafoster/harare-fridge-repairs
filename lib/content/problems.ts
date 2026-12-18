@@ -121,7 +121,7 @@ const coreProblems: ProblemRecord[] = [
     cardText: "Water under the crisper drawers or on the kitchen floor, usually a blocked defrost drain.",
     title: "Fridge Leaking Water? Causes & Repair in Harare",
     description:
-      "Fridge leaking water inside or onto the floor? The cause is usually a blocked defrost drain, a failed gasket or a dispenser line. Repaired at your home in Harare, 24 hours. Call 0782 886 252.",
+      "Fridge leaking water inside or onto the floor? It is usually a blocked defrost drain, a failed gasket or a dispenser line. Repaired at home in Harare, 24/7.",
     h1: "Fridge Leaking Water Inside or Onto the Floor",
     lead:
       "Water under the vegetable drawers, a puddle in front of the fridge every morning, or ice forming at the bottom of the freezer all point to the same thing: melt water that is not going where it should. Harare Fridge Repairs finds the source and fixes it at your home, usually in one visit.",

@@ -169,7 +169,7 @@ const coreFridgeTypes: FridgeTypeRecord[] = [
     cardText: "Bottom freezer fridges with drawers, often inverter driven and sensitive to power quality.",
     title: "Combi Fridge Repairs Harare | Bottom Freezer Fridge-Freezers",
     description:
-      "Combi fridge repairs in Harare for bottom freezer fridge-freezers from Samsung, LG, Bosch, Hisense, Defy and more. Inverter, sensor, defrost and cooling faults repaired at home. Call 0782 886 252.",
+      "Combi fridge repairs in Harare for bottom freezer fridge-freezers from Samsung, LG, Bosch, Hisense and Defy. Inverter and defrost faults fixed at home.",
     h1: "Combi Fridge Repairs in Harare",
     lead:
       "A combi fridge puts the freezer drawers at the bottom and the fresh food at eye level. They are popular in Harare's newer townhouses and apartments, and most of them are electronic, with inverter compressors, multiple sensors and a control board. Harare Fridge Repairs has the diagnostic knowledge these fridges need and repairs them at your home, day or night.",
@@ -597,7 +597,7 @@ const coreFridgeTypes: FridgeTypeRecord[] = [
     cardText: "Glass door drinks fridges in bottle stores, tuck shops, bars and service stations.",
     title: "Beverage Chiller Repairs Harare | Glass Door Drinks Fridges",
     description:
-      "Beverage chiller repairs in Harare for glass door drinks fridges in bottle stores, tuck shops, bars and service stations. Not cooling, icing, fan, compressor and lighting faults fixed on site. Call 0782 886 252.",
+      "Beverage chiller repairs in Harare for glass door drinks fridges in bottle stores, tuck shops and bars. Cooling, fan and compressor faults fixed on site.",
     h1: "Beverage Chiller Repairs in Harare",
     lead:
       "A warm drinks fridge costs a bottle store or tuck shop sales every hour it is down, especially before a hot weekend. Harare Fridge Repairs repairs single, double and triple glass door beverage chillers on site across Harare, 24 hours a day, so the drinks are cold again before your customers notice.",
@@ -717,7 +717,7 @@ const coreFridgeTypes: FridgeTypeRecord[] = [
     cardText: "Stainless steel prep counters and under counter fridges in restaurant kitchens.",
     title: "Under Counter Fridge Repairs Harare | Prep Counter Technicians",
     description:
-      "Under counter fridge and prep counter repairs in Harare for restaurant kitchens, pizza and salad bars and takeaways. Not holding temperature, icing, fan and compressor faults repaired on site. Call 0782 886 252.",
+      "Under counter fridge and prep counter repairs in Harare for restaurant kitchens and takeaways. Icing, fan and compressor faults repaired on site, 24/7.",
     h1: "Under Counter Fridge and Prep Counter Repairs in Harare",
     lead:
       "The stainless steel under counter fridge and the pizza or salad prep counter are the backbone of a restaurant kitchen, and a health inspector will not accept one that is holding 10 degrees. Harare Fridge Repairs repairs under counter fridges, prep counters and saladettes on site in kitchens across Harare, and we come when the kitchen is quiet if you prefer.",
@@ -1017,7 +1017,7 @@ const coreFridgeTypes: FridgeTypeRecord[] = [
     cardText: "Open front dairy, drinks and produce chillers in supermarkets and convenience stores.",
     title: "Multideck Chiller Repairs Harare | Supermarket Open Chillers",
     description:
-      "Multideck chiller repairs in Harare for open front dairy, drinks and produce chillers in supermarkets and convenience stores. Air curtain, fan, defrost, controller and compressor faults repaired on site. Call 0782 886 252.",
+      "Multideck chiller repairs in Harare for open front dairy, drinks and produce chillers in supermarkets. Fan, defrost and compressor faults fixed on site.",
     h1: "Multideck Chiller Repairs in Harare",
     lead:
       "Multideck open chillers hold the dairy, drinks, meat packs and produce that a supermarket sells most of, and a single failed fan can let a whole bay of stock warm up. Harare Fridge Repairs repairs plug in and remote multideck chillers on site in supermarkets, convenience stores and pharmacies across Harare, with out of hours visits to avoid disrupting trading.",
@@ -1137,7 +1137,7 @@ const coreFridgeTypes: FridgeTypeRecord[] = [
     cardText: "Walk in cold rooms and freezer rooms for butcheries, farms, hotels and supermarkets.",
     title: "Cold Room Repairs Harare | Walk-In Chiller & Freezer Rooms",
     description:
-      "Cold room repairs in Harare for walk in chillers and freezer rooms in butcheries, supermarkets, farms, hotels and restaurants. Condensing units, evaporators, controls, doors and regassing, 24/7. Call 0782 886 252.",
+      "Cold room repairs in Harare for walk in chillers and freezer rooms: condensing units, evaporators, controls, doors and regassing, 24 hours a day.",
     h1: "Cold Room Repairs in Harare",
     lead:
       "A cold room holds more stock than any other refrigeration you own, so when it starts to warm up the clock is running. Harare Fridge Repairs repairs walk in cold rooms and freezer rooms across Harare, from butchery chillers in Mbare to farm pack houses outside the city, 24 hours a day. We work on the condensing unit, the evaporator, the controls and the room itself.",

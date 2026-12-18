@@ -524,7 +524,7 @@ const coreServices: ServiceRecord[] = [
     path: "/thermostat-replacement",
     title: "Fridge Thermostat Replacement Harare | Temperature Control",
     description:
-      "Fridge thermostat replacement in Harare for fridges and freezers that are too warm, freezing food or running non stop. Mechanical thermostats, sensors and control boards repaired on site. Call 0782 886 252.",
+      "Fridge thermostat replacement in Harare for fridges and freezers that are too warm, freezing food or running non stop. Thermostats and sensors fitted on site.",
     eyebrow: "Thermostat replacement in Harare",
     h1: "Fridge Thermostat Replacement in Harare",
     lead:
