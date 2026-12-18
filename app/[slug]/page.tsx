@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const page = resolvePage(slug)
   if (!page) return {}
-  return pageMetadata({ title: page.title, description: page.description, path: page.path })
+  return pageMetadata({ title: page.title, description: page.description, path: page.path, article: page.article })
 }
 
 export default async function Page({ params }: Props) {

@@ -349,7 +349,10 @@ const coreAdvicePages: AdviceRecord[] = [
   },
 ]
 
-export const advicePages: AdviceRecord[] = [...coreAdvicePages, ...moreAdvicePages, ...extraAdvicePages, ...gasAdvicePages]
+/** Every advice guide. Each is marked as an article for structured data. */
+export const advicePages: AdviceRecord[] = [...coreAdvicePages, ...moreAdvicePages, ...extraAdvicePages, ...gasAdvicePages].map(
+  (page) => ({ ...page, article: true }),
+)
 
 export function getAdvice(slug: string) {
   return advicePages.find((page) => page.slug === slug)

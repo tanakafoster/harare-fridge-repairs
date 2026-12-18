@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next"
 import { Poppins } from "next/font/google"
+import { Analytics } from "@/components/analytics"
 import { JsonLd } from "@/components/json-ld"
 import { MobileCallBar } from "@/components/mobile-call-bar"
 import { SiteFooter } from "@/components/site-footer"
@@ -57,6 +58,14 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true },
   category: "Home services",
+  // Search Console and Bing Webmaster Tools verification. Set the codes as
+  // environment variables in Vercel; nothing is output until they are set.
+  verification: {
+    ...(process.env.NEXT_PUBLIC_GSC_VERIFICATION ? { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION } : {}),
+    ...(process.env.NEXT_PUBLIC_BING_VERIFICATION
+      ? { other: { "msvalidate.01": process.env.NEXT_PUBLIC_BING_VERIFICATION } }
+      : {}),
+  },
 }
 
 export const viewport: Viewport = {
@@ -82,6 +91,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </main>
         <SiteFooter />
         <MobileCallBar />
+        <Analytics />
       </body>
     </html>
   )

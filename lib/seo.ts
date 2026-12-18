@@ -20,7 +20,7 @@ export function absoluteUrl(path = "/") {
 export function brandTitle(title: string) {
   if (title.includes(site.name)) return title
   const suffixed = `${title} | ${site.name}`
-  return suffixed.length <= 66 ? suffixed : title
+  return suffixed.length <= 62 ? suffixed : title
 }
 
 export type PageMeta = {
@@ -28,6 +28,8 @@ export type PageMeta = {
   description: string
   path: string
   noindex?: boolean
+  /** Guides are shared as articles. */
+  article?: boolean
 }
 
 /**
@@ -45,7 +47,7 @@ export function trimDescription(text: string, max = 158) {
   return `${clean.slice(0, wordEnd > 0 ? wordEnd : max).replace(/[,;:.]$/, "")}…`
 }
 
-export function pageMetadata({ title, description: rawDescription, path, noindex = false }: PageMeta): Metadata {
+export function pageMetadata({ title, description: rawDescription, path, noindex = false, article = false }: PageMeta): Metadata {
   const fullTitle = brandTitle(title)
   const description = trimDescription(rawDescription)
   const canonical = absoluteUrl(path)
@@ -67,7 +69,7 @@ export function pageMetadata({ title, description: rawDescription, path, noindex
           },
         },
     openGraph: {
-      type: "website",
+      type: article ? "article" : "website",
       locale: "en_ZW",
       siteName: site.name,
       title: fullTitle,
@@ -172,6 +174,38 @@ export function webPageSchema({
     isPartOf: { "@id": websiteId },
     about: { "@id": businessId },
     publisher: { "@id": businessId },
+  }
+}
+
+/**
+ * Article markup for the advice guides. Only facts that are on the page:
+ * the H1 as headline, the meta description, the business as author and
+ * publisher, and the git date of the last content change when it is known.
+ */
+export function articleSchema({
+  path,
+  headline,
+  description,
+  dateModified,
+}: {
+  path: string
+  headline: string
+  description: string
+  dateModified?: Date
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": `${absoluteUrl(path)}#article`,
+    headline,
+    description,
+    url: absoluteUrl(path),
+    mainEntityOfPage: { "@id": `${absoluteUrl(path)}#webpage` },
+    image: defaultOgImage.url,
+    inLanguage: "en-ZW",
+    author: { "@id": businessId },
+    publisher: { "@id": businessId },
+    ...(dateModified ? { dateModified: dateModified.toISOString() } : {}),
   }
 }
 

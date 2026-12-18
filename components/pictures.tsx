@@ -5,29 +5,30 @@ type PictureFile = { src: string; width: number; height: number }
 
 /**
  * Photos supplied by Harare Fridge Repairs, stored in /public/images with
- * descriptive file names for image search.
+ * descriptive file names for image search. Pages use the WebP copies
+ * (about 45% smaller); the original JPEGs stay alongside them.
  */
 export const files = {
-  hero: { src: "/images/fridge-repairs-harare-hero.jpg", width: 1600, height: 900 },
-  diagnostics: { src: "/images/fridge-diagnostics-not-cooling-harare.jpg", width: 1400, height: 933 },
-  regassing: { src: "/images/fridge-regassing-service-harare.jpg", width: 1400, height: 933 },
-  doorSeal: { src: "/images/fridge-door-seal-repair-harare.jpg", width: 1400, height: 933 },
-  temperature: { src: "/images/fridge-temperature-check-harare.jpg", width: 1400, height: 933 },
-  freezerIce: { src: "/images/freezer-ice-build-up-repair-harare.jpg", width: 1400, height: 933 },
-  controlBoard: { src: "/images/fridge-control-board-repair-harare.jpg", width: 1400, height: 933 },
-  compressor: { src: "/images/fridge-compressor-replacement-harare.jpg", width: 1400, height: 933 },
-  fan: { src: "/images/fridge-fan-noise-repair-harare.jpg", width: 1400, height: 933 },
-  compressorTest: { src: "/images/fridge-compressor-testing-harare.jpg", width: 1400, height: 933 },
-  frenchDoor: { src: "/images/french-door-fridge-repair-harare.jpg", width: 1400, height: 933 },
-  uprightFreezer: { src: "/images/upright-freezer-repair-technician-harare.jpg", width: 1200, height: 1218 },
-  homeVisit: { src: "/images/fridge-repair-home-visit-harare.jpg", width: 1400, height: 934 },
-  condenser: { src: "/images/fridge-condenser-coil-service-harare.jpg", width: 1400, height: 933 },
-  combi: { src: "/images/combi-fridge-freezer-repair-harare.jpg", width: 1400, height: 933 },
+  hero: { src: "/images/fridge-repairs-harare-hero.webp", width: 1600, height: 900 },
+  diagnostics: { src: "/images/fridge-diagnostics-not-cooling-harare.webp", width: 1400, height: 933 },
+  regassing: { src: "/images/fridge-regassing-service-harare.webp", width: 1400, height: 933 },
+  doorSeal: { src: "/images/fridge-door-seal-repair-harare.webp", width: 1400, height: 933 },
+  temperature: { src: "/images/fridge-temperature-check-harare.webp", width: 1400, height: 933 },
+  freezerIce: { src: "/images/freezer-ice-build-up-repair-harare.webp", width: 1400, height: 933 },
+  controlBoard: { src: "/images/fridge-control-board-repair-harare.webp", width: 1400, height: 933 },
+  compressor: { src: "/images/fridge-compressor-replacement-harare.webp", width: 1400, height: 933 },
+  fan: { src: "/images/fridge-fan-noise-repair-harare.webp", width: 1400, height: 933 },
+  compressorTest: { src: "/images/fridge-compressor-testing-harare.webp", width: 1400, height: 933 },
+  frenchDoor: { src: "/images/french-door-fridge-repair-harare.webp", width: 1400, height: 933 },
+  uprightFreezer: { src: "/images/upright-freezer-repair-technician-harare.webp", width: 1200, height: 1218 },
+  homeVisit: { src: "/images/fridge-repair-home-visit-harare.webp", width: 1400, height: 934 },
+  condenser: { src: "/images/fridge-condenser-coil-service-harare.webp", width: 1400, height: 933 },
+  combi: { src: "/images/combi-fridge-freezer-repair-harare.webp", width: 1400, height: 933 },
   // 800x600 crops for the home page collage, where each tile is at most 260px wide.
-  collageCombi: { src: "/images/collage/combi-fridge-freezer-harare.jpg", width: 800, height: 600 },
-  collageFrenchDoor: { src: "/images/collage/french-door-fridge-harare.jpg", width: 800, height: 600 },
-  collageUprightFreezer: { src: "/images/collage/upright-freezer-harare.jpg", width: 800, height: 600 },
-  collageCommercial: { src: "/images/collage/commercial-fridge-harare.jpg", width: 800, height: 600 },
+  collageCombi: { src: "/images/collage/combi-fridge-freezer-harare.webp", width: 800, height: 600 },
+  collageFrenchDoor: { src: "/images/collage/french-door-fridge-harare.webp", width: 800, height: 600 },
+  collageUprightFreezer: { src: "/images/collage/upright-freezer-harare.webp", width: 800, height: 600 },
+  collageCommercial: { src: "/images/collage/commercial-fridge-harare.webp", width: 800, height: 600 },
 } satisfies Record<string, PictureFile>
 
 /**

@@ -46,6 +46,8 @@ export type ContentPage = {
     serviceType?: string
     areaName?: string
   }
+  /** Marks a guide: adds Article markup and an og:type of article. */
+  article?: boolean
   pageType?: "WebPage" | "CollectionPage" | "AboutPage" | "ContactPage" | "FAQPage"
 }
 

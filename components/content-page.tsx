@@ -16,7 +16,9 @@ import { JsonLd } from "@/components/json-ld"
 import { SisterSiteNote } from "@/components/sister-site-note"
 import { sisterNotes } from "@/lib/sister-sites"
 import type { ContentPage, ContentSection } from "@/lib/content/model"
-import { serviceSchema, webPageSchema } from "@/lib/seo"
+import { lastModifiedFor } from "@/lib/content-dates"
+import { allRoutes } from "@/lib/routes"
+import { articleSchema, serviceSchema, webPageSchema } from "@/lib/seo"
 
 function SectionBody({ section }: { section: ContentSection }) {
   switch (section.kind) {
@@ -79,6 +81,17 @@ export function ContentPageView({ page }: { page: ContentPage }) {
   const schemas: Record<string, unknown>[] = [
     webPageSchema({ path: page.path, name: page.h1, description: page.description, type: page.pageType ?? "WebPage" }),
   ]
+  if (page.article) {
+    const route = allRoutes().find((entry) => entry.path === page.path)
+    schemas.push(
+      articleSchema({
+        path: page.path,
+        headline: page.h1,
+        description: page.description,
+        dateModified: route ? lastModifiedFor(route.sources) : undefined,
+      }),
+    )
+  }
   if (page.schema) {
     schemas.push(
       serviceSchema({
