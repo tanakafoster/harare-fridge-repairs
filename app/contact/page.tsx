@@ -8,7 +8,7 @@ import { regionLink, regions } from "@/lib/content/areas"
 import { pageMetadata, webPageSchema } from "@/lib/seo"
 import { defaultWhatsappMessage, site, whatsappLink } from "@/lib/site"
 
-const title = "Contact Harare Fridge Repairs | Call or WhatsApp 0782 886 252, 24/7"
+const title = "Contact Harare Fridge Repairs | 0782 886 252, 24/7"
 const description =
   "Call 0782 886 252 or 0719 227 718, or WhatsApp us, for fridge and freezer repairs anywhere in Harare. Open 24 hours a day, 7 days a week. Mobile technicians, no shop visit needed."
 

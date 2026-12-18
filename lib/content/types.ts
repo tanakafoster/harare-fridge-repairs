@@ -102,7 +102,7 @@ const coreFridgeTypes: FridgeTypeRecord[] = [
     group: "home",
     usedIn: "Family homes across Harare",
     cardText: "The top freezer fridge-freezer found in most Harare kitchens, frost free or manual.",
-    title: "Double Door Fridge Repairs Harare | Top Freezer Fridge-Freezers",
+    title: "Double Door Fridge Repairs Harare | Top Freezer Fridges",
     description:
       "Double door fridge repairs in Harare for top freezer fridge-freezers. Fridge section warm, freezer icing up, fan, defrost and compressor faults repaired at home. Call 0782 886 252.",
     h1: "Double Door Fridge Repairs in Harare",
@@ -227,7 +227,7 @@ const coreFridgeTypes: FridgeTypeRecord[] = [
     group: "home",
     usedIn: "Larger homes in Borrowdale, Mount Pleasant, Highlands, Greendale and similar suburbs",
     cardText: "Large American style fridges with ice makers and water dispensers.",
-    title: "Side by Side Fridge Repairs Harare | Samsung, LG, Hisense, Bosch",
+    title: "Side by Side Fridge Repairs Harare | Samsung, LG, Hisense",
     description:
       "Side by side fridge repairs in Harare for Samsung, LG, Hisense, Bosch, Defy and other large fridges. Ice maker, water dispenser, cooling, fan and inverter faults repaired at home. Call 0782 886 252.",
     h1: "Side by Side Fridge Repairs in Harare",
@@ -287,7 +287,7 @@ const coreFridgeTypes: FridgeTypeRecord[] = [
     group: "home",
     usedIn: "Large family kitchens and executive homes",
     cardText: "Two door fresh food section above wide freezer drawers, usually with an inverter compressor.",
-    title: "French Door Fridge Repairs Harare | Samsung, LG, Hisense & More",
+    title: "French Door Fridge Repairs Harare | Samsung, LG & More",
     description:
       "French door fridge repairs in Harare for Samsung, LG, Hisense, Bosch and Smeg French door fridges. Cooling, ice maker, fan, sensor and inverter faults repaired at home, 24/7. Call 0782 886 252.",
     h1: "French Door Fridge Repairs in Harare",
@@ -532,7 +532,7 @@ const coreFridgeTypes: FridgeTypeRecord[] = [
     group: "home",
     usedIn: "Kitchens, pantries, small restaurants",
     cardText: "Drawer freezers that stand like a fridge, usually frost free with a fan and defrost system.",
-    title: "Upright Freezer Repairs Harare | Frost Free Freezer Technicians",
+    title: "Upright Freezer Repairs Harare | Frost Free Freezers",
     description:
       "Upright freezer repairs in Harare for frost free and manual defrost drawer freezers. Not freezing, icing up, fan, defrost, thermostat and compressor faults repaired at home. Call 0782 886 252.",
     h1: "Upright Freezer Repairs in Harare",
@@ -775,7 +775,7 @@ const coreFridgeTypes: FridgeTypeRecord[] = [
     group: "commercial",
     usedIn: "Restaurant and hotel kitchens, canteens, catering companies, supermarkets",
     cardText: "Single and double door stainless steel uprights in restaurant, hotel and canteen kitchens.",
-    title: "Commercial Upright Fridge Repairs Harare | Stainless Steel Uprights",
+    title: "Commercial Upright Fridge Repairs Harare | Steel Uprights",
     description:
       "Commercial upright fridge and freezer repairs in Harare for restaurants, hotels, canteens and caterers. Fan, defrost, controller, compressor and gasket faults repaired on site, 24/7. Call 0782 886 252.",
     h1: "Commercial Upright Fridge and Freezer Repairs in Harare",
@@ -895,7 +895,7 @@ const coreFridgeTypes: FridgeTypeRecord[] = [
     group: "commercial",
     usedIn: "Butcheries, supermarket meat counters, fishmongers",
     cardText: "Serve over meat display counters and butchery fridges where temperature is a health matter.",
-    title: "Butchery Display Fridge Repairs Harare | Meat Counter Technicians",
+    title: "Butchery Display Fridge Repairs Harare | Meat Counters",
     description:
       "Butchery display fridge and meat counter repairs in Harare. Serve over counters not holding temperature, misting glass, icing, fan and compressor faults repaired on site, 24 hours. Call 0782 886 252.",
     h1: "Butchery Display Fridge Repairs in Harare",

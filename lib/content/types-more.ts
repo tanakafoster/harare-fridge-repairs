@@ -17,7 +17,7 @@ export const moreFridgeTypes: FridgeTypeRecord[] = [
     group: "home",
     usedIn: "Most newer family homes, combis, double doors and side by sides",
     cardText: "No frost fridges that defrost themselves with a fan, heater and sensors.",
-    title: "Frost Free Fridge Repairs Harare | No Frost Defrost & Fan Faults",
+    title: "Frost Free Fridge Repairs Harare | Defrost & Fan Faults",
     description:
       "Frost free fridge repairs in Harare. Ice on the back panel, warm fridge section, fan noise or water under the drawers fixed at your home, 24/7. Call 0782 886 252.",
     h1: "Frost Free Fridge Repairs in Harare",
@@ -212,7 +212,7 @@ export const moreFridgeTypes: FridgeTypeRecord[] = [
     group: "home",
     usedIn: "Homes with backup power, plots, farms and smallholdings around Harare",
     cardText: "12 V and 24 V DC fridges and chest freezers that run straight off solar batteries.",
-    title: "Solar Fridge Repairs Harare | 12V & 24V DC Fridges and Freezers",
+    title: "Solar Fridge Repairs Harare | 12V & 24V DC Fridges, Freezers",
     description:
       "Solar and DC fridge repairs in Harare: 12 V and 24 V fridges and chest freezers with DC compressors and control modules, repaired on site, 24/7. Call 0782 886 252.",
     h1: "Solar and DC Fridge and Freezer Repairs in Harare",

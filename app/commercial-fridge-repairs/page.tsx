@@ -9,7 +9,7 @@ import { site } from "@/lib/site"
 
 const page: ContentPage = {
   path: "/commercial-fridge-repairs",
-  title: "Commercial Fridge Repairs Harare | Chillers, Displays, Cold Rooms",
+  title: "Commercial Fridge Repairs Harare | Chillers & Cold Rooms",
   description:
     "Commercial fridge repairs in Harare for shops, restaurants, bars, butcheries, bakeries and pharmacies: underbar fridges, beverage chillers, multidecks, display freezers, ice machines and cold rooms. 24/7 callouts.",
   eyebrow: "For businesses",

@@ -154,7 +154,7 @@ export const extraFridgeTypes: FridgeTypeRecord[] = [
     group: "home",
     usedIn: "Large family homes and new kitchens across Harare's northern and eastern suburbs",
     cardText: "Four door cross-door fridges with two freezer drawers and a convertible zone.",
-    title: "Multi Door Fridge Repairs Harare | Four Door & Cross Door Fridges",
+    title: "Multi Door Fridge Repairs Harare | Four & Cross Door Fridges",
     description:
       "Four door and cross-door fridge repairs in Harare. Convertible zone, sensor, fan, damper, inverter and door faults on Hisense, Samsung, LG and more, 24/7.",
     h1: "Multi Door and Four Door Fridge Repairs in Harare",

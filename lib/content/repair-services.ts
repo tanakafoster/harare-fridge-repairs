@@ -633,7 +633,7 @@ export const repairServices: ServiceRecord[] = [
     shortName: "Start relay and overload replacement",
     cardText: "Compressor start relays, overload protectors and capacitors tested and replaced, the usual fix for a humming, clicking fridge.",
     path: "/fridge-start-relay-replacement",
-    title: "Fridge Start Relay & Overload Replacement Harare | Hum and Click",
+    title: "Fridge Start Relay Replacement Harare | Hum & Click Fixed",
     description:
       "Fridge start relay, overload and capacitor replacement in Harare. Humming, clicking, not cooling after a power cut? Tested and fixed at your home, 24/7.",
     eyebrow: "Start relay replacement in Harare",

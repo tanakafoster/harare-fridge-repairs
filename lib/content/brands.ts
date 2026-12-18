@@ -29,7 +29,7 @@ export const brands: BrandRecord[] = [
     tier: "popular",
     origin: "South Korea",
     cardText: "Digital inverter, Twin Cooling and side by side models with ice makers and error codes.",
-    title: "Samsung Fridge Repairs Harare | Inverter & Side by Side Experts",
+    title: "Samsung Fridge Repairs Harare | Inverter & Side by Side",
     description:
       "Samsung fridge repairs in Harare for top freezer, combi, side by side and French door models. Digital inverter, Twin Cooling, ice maker, defrost and error code faults repaired at home. Call 0782 886 252.",
     lead:
@@ -143,7 +143,7 @@ export const brands: BrandRecord[] = [
     tier: "popular",
     origin: "South Africa",
     cardText: "The most common fridge brand in Harare homes, from manual defrost to no frost models.",
-    title: "Defy Fridge Repairs Harare | Top Freezer, Combi & Chest Freezers",
+    title: "Defy Fridge Repairs Harare | Top Freezer, Combi & Chest",
     description:
       "Defy fridge repairs in Harare for top freezer, bottom freezer, side by side and chest freezer models. Thermostat, defrost, compressor, door seal and regassing faults repaired at your address. Call 0782 886 252.",
     lead:
@@ -371,7 +371,7 @@ export const brands: BrandRecord[] = [
     tier: "popular",
     origin: "Zimbabwe",
     cardText: "Zimbabwe's own fridge and freezer brand, made in Harare and repaired with local parts.",
-    title: "Capri Fridge Repairs Harare | Zimbabwean Fridges & Chest Freezers",
+    title: "Capri Fridge Repairs Harare | Fridges & Chest Freezers",
     description:
       "Capri fridge repairs in Harare for Capri double door fridges, single door fridges and chest freezers. Thermostat, relay, compressor and regas repairs on site.",
     lead:
@@ -768,7 +768,7 @@ export const brands: BrandRecord[] = [
     tier: "premium",
     origin: "Germany",
     cardText: "Premium German fridges with CustomFlex and TwinTech, often built in.",
-    title: "AEG Fridge Repairs Harare | Built In & Freestanding AEG Fridges",
+    title: "AEG Fridge Repairs Harare | Built In & Freestanding Models",
     description:
       "AEG fridge repairs in Harare for built in and freestanding AEG combi fridges, side by sides and freezers. Sensor, fan, defrost, control module and compressor faults repaired carefully at home. Call 0782 886 252.",
     lead:
@@ -825,7 +825,7 @@ export const brands: BrandRecord[] = [
     tier: "premium",
     origin: "Germany",
     cardText: "Long life premium fridges with PerfectFresh, mostly built in, worth repairing well.",
-    title: "Miele Fridge Repairs Harare | Premium Built In Fridge Technicians",
+    title: "Miele Fridge Repairs Harare | Premium Built In Fridges",
     description:
       "Miele fridge repairs in Harare for built in and freestanding Miele fridges and freezers. PerfectFresh, sensor, fan, defrost, control and compressor faults repaired carefully at your home. Call 0782 886 252.",
     lead:
@@ -1162,7 +1162,7 @@ export const brands: BrandRecord[] = [
     tier: "budget",
     origin: "Egypt",
     cardText: "Budget Egyptian fridges and freezers that are simple to repair.",
-    title: "White Whale Fridge Repairs Harare | White Whale Fridges & Freezers",
+    title: "White Whale Fridge Repairs Harare | Fridges & Chest Freezers",
     description:
       "White Whale fridge repairs in Harare for double door and single door fridges and chest freezers. Thermostat, relay and compressor faults fixed at home.",
     lead:
@@ -1386,7 +1386,7 @@ export const brands: BrandRecord[] = [
     tier: "premium",
     origin: "New Zealand",
     cardText: "ActiveSmart fridges, integrated column fridges and CoolDrawer models, repaired with care.",
-    title: "Fisher & Paykel Fridge Repairs Harare | ActiveSmart & Integrated",
+    title: "Fisher & Paykel Fridge Repairs Harare | ActiveSmart Models",
     description:
       "Fisher & Paykel fridge repairs in Harare: ActiveSmart, French door, integrated and ice and water models. Sensor, fan, board and ice faults fixed at home.",
     lead:

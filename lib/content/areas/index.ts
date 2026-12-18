@@ -49,7 +49,7 @@ export const regions: RegionRecord[] = [
     region: "north",
     name: "Harare North",
     shortName: "Northern suburbs",
-    title: "Fridge Repairs Harare North | Borrowdale, Mount Pleasant, Highlands",
+    title: "Fridge Repairs Harare North | Borrowdale, Highlands & More",
     description:
       "Mobile fridge and freezer repairs across Harare's northern suburbs, from the Avenues to Borrowdale, Highlands, Mount Pleasant and Hatcliffe. 24/7, all brands.",
     h1: "Fridge Repairs in Harare's Northern Suburbs",
@@ -85,7 +85,7 @@ export const regions: RegionRecord[] = [
     region: "south",
     name: "Harare South",
     shortName: "Southern suburbs",
-    title: "Fridge Repairs Harare South | Hatfield, Waterfalls, Highfield",
+    title: "Fridge Repairs Harare South | Hatfield, Waterfalls & More",
     description:
       "Fridge and freezer repairs across southern Harare, including Hatfield, Waterfalls, Highfield, Glen View, Budiriro, Mbare, Southerton and Chitungwiza. 24/7.",
     h1: "Fridge Repairs in Harare's Southern Suburbs",
@@ -121,7 +121,7 @@ export const regions: RegionRecord[] = [
     region: "east",
     name: "Harare East",
     shortName: "Eastern suburbs",
-    title: "Fridge Repairs Harare East | Greendale, Eastlea, Mabvuku, Msasa, Ruwa",
+    title: "Fridge Repairs Harare East | Greendale, Msasa, Ruwa & More",
     description:
       "Mobile fridge and freezer repairs in eastern Harare: Greendale, Eastlea, Hillside, Mandara, Msasa, Mabvuku, Tafara, Ruwa and Zimre Park. 24/7 callouts.",
     h1: "Fridge Repairs in Harare's Eastern Suburbs",
@@ -157,7 +157,7 @@ export const regions: RegionRecord[] = [
     region: "west",
     name: "Harare West",
     shortName: "Western suburbs",
-    title: "Fridge Repairs Harare West | Mabelreign, Westgate, Kuwadzana, Tynwald",
+    title: "Fridge Repairs Harare West | Mabelreign, Kuwadzana & More",
     description:
       "Fridge and freezer repairs across western Harare, including Mabelreign, Westgate, Marlborough, Belvedere, Kuwadzana, Warren Park, Tynwald and Norton. 24/7.",
     h1: "Fridge Repairs in Harare's Western Suburbs",
@@ -391,6 +391,16 @@ const shortTitleVariants: AreaText[] = [
   (_name: string, place: string) => `Fridge Repairs in ${place} | Same-Day Service`,
   (name: string) => `${name} Fridge Repairs & Regassing | Harare`,
 ]
+
+/**
+ * Suburb title: the long pattern when it fits in about 60 characters (what
+ * Google shows before cutting a title), otherwise the short pattern.
+ */
+function areaTitle(area: AreaSeed, seed: string) {
+  const long = pick(titleVariants, `${seed}-title`)(area.name, placeName(area))
+  if (area.name.length <= 12 && long.length <= 60) return long
+  return pick(shortTitleVariants, `${seed}-title`)(area.name, placeName(area))
+}
 
 const descriptionVariants: AreaText[] = [
   (_name: string, place: string) =>
@@ -655,7 +665,7 @@ export function buildAreaPage(area: AreaRecord): ContentPage {
 
   return {
     path: area.path,
-    title: pick(area.name.length > 12 ? shortTitleVariants : titleVariants, `${seed}-title`)(area.name, placeName(area)),
+    title: areaTitle(area, seed),
     description: areaDescription(area),
     eyebrow: `${region.name} · Fridge repairs`,
     h1: pick(h1Variants, `${seed}-h1`)(area.name, placeName(area)),

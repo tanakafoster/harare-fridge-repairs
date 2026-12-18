@@ -10,7 +10,7 @@ import { site } from "@/lib/site"
 
 const page: ContentPage = {
   path: "/refrigerator-repairs",
-  title: "Refrigerator Repairs Harare | Every Fridge & Freezer Type Repaired",
+  title: "Refrigerator Repairs Harare | Every Fridge & Freezer Type",
   description: `Refrigerator repairs in Harare for all ${fridgeTypes.length} fridge and freezer types: single and double door, combi, side by side, French door, bar fridges, wine coolers, chest and upright freezers, chillers, underbar and display fridges, cold rooms.`,
   eyebrow: "Repairs by fridge type",
   h1: "Refrigerator Repairs in Harare for Every Type of Fridge and Freezer",
