@@ -1602,6 +1602,10 @@ export function buildBrandPage(brand: BrandRecord): ContentPage {
     eyebrow: `${brand.name} fridge repairs in Harare`,
     h1: `${brand.name} Fridge Repairs in Harare`,
     lead: brand.lead,
+    quickAnswer: {
+      question: `Can you repair my ${brand.name} fridge in Harare?`,
+      answer: `Yes. Harare Fridge Repairs repairs ${brand.name} fridges and freezers at your home or business anywhere in Harare, 24 hours a day. We are an independent refrigeration service, not an authorised ${brand.name} agent. The technician tests the fridge, explains the fault and agrees the price before any work starts. Call or WhatsApp 0782 886 252 with the model number and the fault.`,
+    },
     points: [
       `All ${brand.name} fridge and freezer models`,
       "Repaired at your home or business, anywhere in Harare",

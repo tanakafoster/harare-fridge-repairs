@@ -1315,6 +1315,10 @@ export function buildFridgeTypePage(type: FridgeTypeRecord): ContentPage {
     eyebrow: `${type.name} repairs in Harare`,
     h1: type.h1,
     lead: type.lead,
+    quickAnswer: {
+      question: `Do you repair ${type.plural} in Harare?`,
+      answer: `Yes. Harare Fridge Repairs repairs ${type.plural} on site, at your home or business anywhere in Harare, 24 hours a day. The technician tests it first, explains the fault in plain language and agrees the price with you before any work starts. Call or WhatsApp 0782 886 252 or 0719 227 718 with your suburb and the fault.`,
+    },
     points: type.points,
     picture: type.picture,
     pictureAlt: type.pictureAlt,

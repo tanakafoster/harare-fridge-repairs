@@ -106,7 +106,7 @@ export function ContentPageView({ page }: { page: ContentPage }) {
 
   const hasSisterNote = Boolean(sisterNotes[page.path])
 
-  return (
+  const body = (
     <>
       <JsonLd data={schemas} />
       <PageHero
@@ -149,4 +149,6 @@ export function ContentPageView({ page }: { page: ContentPage }) {
       <CtaBand title={page.cta.title} text={page.cta.text} whatsappMessage={page.whatsappMessage} />
     </>
   )
+  // Guides are self-contained articles; other pages are plain sections of <main>.
+  return page.article ? <article>{body}</article> : body
 }

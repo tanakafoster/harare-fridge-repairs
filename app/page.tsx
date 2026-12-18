@@ -148,6 +148,24 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* A direct answer near the top, for readers and answer engines. */}
+      <section aria-labelledby="short-answer" className="bg-white py-10 sm:py-12">
+        <div className="container-site">
+          <div className="max-w-3xl rounded-2xl border border-line bg-ice p-6 sm:p-8">
+            <p className="eyebrow">The short answer</p>
+            <h2 id="short-answer" className="mt-2 text-xl font-bold sm:text-2xl">
+              Where can I get my fridge repaired in Harare?
+            </h2>
+            <p className="mt-3 text-base leading-relaxed sm:text-lg">
+              Harare Fridge Repairs is a mobile, fridge-only repair service covering every suburb of Harare, plus
+              Chitungwiza, Ruwa and Norton. A technician comes to your home or business, usually the same day, and
+              repairs and regasses fridges, freezers and commercial refrigeration on site. Calls and WhatsApp are
+              answered 24 hours a day on {site.phonePrimaryDisplay} and {site.phoneSecondaryDisplay}.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <TrustStrip />
 
       <Section tone="frost">

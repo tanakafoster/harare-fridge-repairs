@@ -24,6 +24,11 @@ export const repairServices: ServiceRecord[] = [
     h1: "Fridge Door Seal Replacement in Harare",
     lead:
       "A torn or hardened door seal lets warm, humid air into the fridge all day. The result is frost, water, a fridge that never switches off and a compressor that wears out early. Harare Fridge Repairs measures, supplies and fits new door gaskets at your home or business, and adjusts the door so the new seal closes properly.",
+    quickAnswer: {
+      question: "How do I know if my fridge door seal needs replacing?",
+      answer:
+        "Close a strip of paper in the door and pull it. If it slides out easily anywhere around the gasket, the seal is leaking. Other signs are frost or water near the door, a torn or hardened gasket and a fridge that runs for longer than it used to. We fit new door seals on site across Harare.",
+    },
     points: [
       "Household fridges, chest freezers and commercial cabinets",
       "Seal measured and matched to your model",
@@ -126,6 +131,11 @@ export const repairServices: ServiceRecord[] = [
     h1: "Fridge Fan Motor Replacement in Harare",
     lead:
       "On a frost free fridge the fans do as much work as the gas. When the evaporator fan in the freezer fails, cold air stops reaching the fridge section. When the condenser fan at the back fails, the compressor overheats. Harare Fridge Repairs tests and replaces fridge fan motors at your home or business.",
+    quickAnswer: {
+      question: "Why is my fridge fan noisy or not working?",
+      answer:
+        "A squealing, ticking or scraping fan usually has a worn bearing or a blade catching on ice. A fan that has stopped leaves the fridge warm while the freezer stays cold on frost free fridges, or makes the compressor overheat if it is the condenser fan. We find out why the fan failed, including any defrost fault behind the ice, and replace it on site.",
+    },
     points: [
       "Evaporator fans in frost free freezers",
       "Condenser fans on household and commercial units",
@@ -228,6 +238,11 @@ export const repairServices: ServiceRecord[] = [
     h1: "Frost Free Fridge Defrost Repairs in Harare",
     lead:
       "A frost free fridge melts its own frost automatically, a few times a day. When one part of that defrost system fails, ice builds up behind the freezer panel until air stops flowing and the fridge goes warm. Harare Fridge Repairs clears the ice, finds the failed part and replaces it at your address, so the problem does not return in a fortnight.",
+    quickAnswer: {
+      question: "Why does my frost free fridge keep icing up?",
+      answer:
+        "A frost free fridge melts the frost off its evaporator a few times a day with a heater, controlled by a timer, a bimetal thermostat or a sensor. When one of those parts fails, ice builds up behind the freezer panel, airflow stops and the fridge section warms up. Defrosting it by hand only helps for a while: the failed part has to be found and replaced.",
+    },
     points: [
       "Defrost heaters, timers, bimetals and sensors",
       "Frozen and blocked drains cleared and drain heaters replaced",
@@ -330,6 +345,11 @@ export const repairServices: ServiceRecord[] = [
     h1: "Fridge Control Board and Electronics Repairs in Harare",
     lead:
       "Modern fridges are run by an electronic control board that reads sensors, drives the fans, controls the defrost and, on inverter models, powers the compressor. Power surges are hard on these boards. Harare Fridge Repairs tests the board and everything around it at your address, so you only replace what has failed.",
+    quickAnswer: {
+      question: "Can a fridge control board be repaired?",
+      answer:
+        "Often the fault is not the board itself. Many board faults turn out to be a failed sensor or a burnt connector, which costs far less to fix. Our technician checks the supply, reads any fault codes, tests the sensors and the board outputs, and replaces only the part that has failed, including the board when it really is the cause.",
+    },
     points: [
       "Main boards, display boards and inverter drivers",
       "Temperature sensors tested against their specification",
@@ -433,6 +453,11 @@ export const repairServices: ServiceRecord[] = [
     h1: "Fridge Power Surge Damage Repairs in Harare",
     lead:
       "Load shedding and voltage swings are among the most common causes of sudden fridge failures in Harare. When the power comes back with a spike, or comes back too low, the most sensitive parts of the fridge take the damage. Harare Fridge Repairs tests each part in turn at your address and repairs only what the surge actually broke.",
+    quickAnswer: {
+      question: "Can a fridge be repaired after a power surge?",
+      answer:
+        "Usually, yes. A surge after load shedding most often damages the control or inverter board, a sensor, the start relay or the fridge guard, and sometimes the compressor. We test each part to find what failed, repair the fridge on site, and recommend a fridge guard with a start delay so it does not happen again.",
+    },
     points: [
       "Start relays, overloads and capacitors",
       "Control boards, display boards and fuses",
@@ -535,6 +560,11 @@ export const repairServices: ServiceRecord[] = [
     h1: "Fridge and Freezer Servicing in Harare",
     lead:
       "Most fridge breakdowns give plenty of warning: dust on the condenser, a tired seal, a drain starting to block, a fan beginning to chirp. A service catches those before they become a callout. Harare Fridge Repairs services household fridges and freezers and provides planned maintenance for commercial refrigeration across Harare.",
+    quickAnswer: {
+      question: "What does a fridge service include?",
+      answer:
+        "A service cleans the condenser coils, checks the condenser and evaporator fans, inspects and paper tests the door seals, flushes the defrost drain, measures the fridge and freezer temperatures and checks the compressor's current and start parts. It is done at your address, and the technician talks you through what was found. Businesses can book planned visits.",
+    },
     points: [
       "Condenser coils cleaned and airflow checked",
       "Door seals, drains and fans inspected",
@@ -640,6 +670,11 @@ export const repairServices: ServiceRecord[] = [
     h1: "Fridge Start Relay and Overload Replacement in Harare",
     lead:
       "When a fridge hums, clicks and then goes quiet every few minutes without cooling, the compressor is trying to start and failing. The cause is often not the compressor at all but the small parts clipped to its side: the start relay, the overload protector and, on some models, a capacitor. Harare Fridge Repairs tests them at your address and replaces the one that has failed, usually in a single visit.",
+    quickAnswer: {
+      question: "Why does my fridge hum and click but not start?",
+      answer:
+        "A hum followed by a click every minute or two is usually the compressor trying to start and its overload cutting it off. The cause is often a failed start relay, overload or capacitor, low voltage after a power cut, or occasionally a seized compressor. We test the start parts and the compressor and replace the part that has failed, usually in one short visit.",
+    },
     points: [
       "PTC and current relays, overloads and start capacitors",
       "Tested with a meter before anything is replaced",

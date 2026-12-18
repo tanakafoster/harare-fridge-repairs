@@ -33,13 +33,18 @@ const coreServices: ServiceRecord[] = [
     shortName: "Fridge repairs",
     cardText: "Diagnosis and repair of any household or commercial fridge at your address, anywhere in Harare.",
     path: "/fridge-repairs",
-    title: "Fridge Repairs Harare | Mobile Fridge Technicians, 24/7",
+    title: "Fridge Repair Service Harare | Home Visit Fridge Technicians",
     description:
       "Fridge repairs in Harare at your home or business. We diagnose cooling faults, leaks, noise, electrical and compressor problems on all fridge brands, 24 hours a day. Call 0782 886 252.",
     eyebrow: "Fridge repairs in Harare",
     h1: "Fridge Repairs in Harare, At Your Address",
     lead:
       "A fridge that has stopped cooling cannot wait until Monday. Harare Fridge Repairs sends a refrigeration technician to your home, shop or kitchen anywhere in Harare, finds the real fault and fixes it on the spot wherever parts allow. We work on fridges and freezers only, which is why we are quick at it.",
+    quickAnswer: {
+      question: "Can you repair my fridge at home in Harare?",
+      answer:
+        "Yes. Harare Fridge Repairs is a mobile, fridge-only repair service. A technician comes to your home or business anywhere in Harare, tests the fridge, explains the fault and agrees the price before any work starts. Most repairs, including regassing and compressors, are done where the fridge stands. Call or WhatsApp 0782 886 252, 24 hours a day.",
+    },
     points: [
       "All brands, from Defy and KIC to Samsung, LG, Hisense and Bosch",
       "Single door, double door, combi, side by side and French door fridges",
@@ -173,6 +178,11 @@ const coreServices: ServiceRecord[] = [
     h1: "Fridge Regassing in Harare, Done the Right Way",
     lead:
       "A fridge does not use up gas. If yours is low on refrigerant, it has a leak, and a refill without a leak repair is money poured down the drain. Harare Fridge Repairs finds the leak, repairs it, pulls a deep vacuum and recharges the system to the weight on the rating plate, at your address, any time of day.",
+    quickAnswer: {
+      question: "What does a proper fridge regas include?",
+      answer:
+        "A proper regas finds and repairs the leak, replaces the filter drier, pulls a vacuum to remove air and moisture, and charges the correct gas by weight to the figure on the rating plate. A top up without a leak repair does not last. Our technician measures the pressures first, because many fridges that stop cooling do not need gas at all.",
+    },
     points: [
       "R134a, R600a, R290, R404A and R22 systems",
       "Electronic leak detection and nitrogen pressure testing",
@@ -296,6 +306,11 @@ const coreServices: ServiceRecord[] = [
     h1: "Freezer Repairs in Harare for Chest and Upright Freezers",
     lead:
       "A freezer full of meat is a lot of money to lose. Harare Fridge Repairs attends chest freezers, upright freezers and deep freezers across Harare, day and night, and gets them freezing again before the contents thaw. From a family freezer in Waterfalls to a bank of chest freezers in a Mbare butchery, the work is the same: find the fault, fix it properly.",
+    quickAnswer: {
+      question: "Can you repair my chest or upright freezer at home?",
+      answer:
+        "Yes. We repair chest freezers, upright freezers and commercial display freezers at your home or business anywhere in Harare. The usual faults are thermostats, start relays, lid and door seals, defrost parts on frost free uprights, and gas leaks. The technician tests the freezer and agrees the price before any work starts.",
+    },
     points: [
       "Chest freezers, upright freezers and fridge-freezer units",
       "KIC, Defy, Kelvinator, Capri, Hisense and all other brands",
@@ -413,6 +428,11 @@ const coreServices: ServiceRecord[] = [
     h1: "Fridge Compressor Replacement in Harare",
     lead:
       "The compressor is the heart of your fridge and the most expensive part to replace, which is exactly why it should never be condemned on a hunch. Harare Fridge Repairs tests the compressor windings, the start relay and the overload before deciding anything. When a compressor really has failed, we replace it on site with a matched unit, a new filter drier and the correct gas charge.",
+    quickAnswer: {
+      question: "Does my fridge need a new compressor?",
+      answer:
+        "Not always. A fridge that hums and clicks, or sits silent with the light on, often has a failed start relay, overload or capacitor, which costs far less than a compressor. We measure the compressor and its start parts before recommending a replacement. When a new compressor is needed, it is fitted on site with a new drier, a vacuum and a weighed gas charge.",
+    },
     points: [
       "Winding resistance, running current and pumping tests before any decision",
       "Relays, capacitors and overloads replaced when they are the real fault",
@@ -529,6 +549,11 @@ const coreServices: ServiceRecord[] = [
     h1: "Fridge Thermostat Replacement in Harare",
     lead:
       "The thermostat decides when your fridge runs and when it rests. When it fails, the fridge either never cools, freezes everything on the shelves, or runs all day and sends your electricity bill up. Harare Fridge Repairs tests and replaces mechanical thermostats, electronic temperature sensors and control boards on all fridge and freezer brands, at your address in Harare.",
+    quickAnswer: {
+      question: "How do I know if my fridge thermostat has failed?",
+      answer:
+        "A failed thermostat usually shows as a fridge that never switches off and freezes food, a fridge that stays warm with the compressor silent, or one that only works on the coldest setting. On electronic fridges the same symptoms can come from a temperature sensor or the control board. Our technician tests which part has failed and replaces it on site.",
+    },
     points: [
       "Mechanical capillary thermostats on older fridges and chest freezers",
       "NTC sensors and control boards on modern electronic fridges",
@@ -633,6 +658,11 @@ const coreServices: ServiceRecord[] = [
     h1: "24 Hour Fridge Repairs in Harare, Every Day of the Year",
     lead:
       "Fridges do not fail at convenient times. A butchery cold room goes down on a Saturday night, a restaurant walk in stops cooling before Sunday lunch, or the family fridge dies on a public holiday. Harare Fridge Repairs answers the phone around the clock and sends a technician to your address, anywhere in Harare, whenever you need one.",
+    quickAnswer: {
+      question: "Can I get a fridge repaired at night or on a public holiday in Harare?",
+      answer:
+        "Yes. Harare Fridge Repairs answers calls and WhatsApp 24 hours a day, 7 days a week, including public holidays, and attends genuine emergencies outside normal hours, such as a shop chiller full of stock or a freezer failing overnight. Call 0782 886 252 or 0719 227 718 and we confirm the price before any work starts.",
+    },
     points: [
       "Open 24 hours, 7 days a week, including public holidays",
       "Emergency callouts for homes and businesses across Harare",
