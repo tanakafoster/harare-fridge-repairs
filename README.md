@@ -53,7 +53,11 @@ Sitemap `lastmod` dates come from the git history of the files that hold each pa
 2. Add the domain `hararefridgerepairs.co.zw` (and `www`) under the project's Domains tab and point the DNS records Vercel shows you at the registrar.
 3. After the first deploy, submit `https://hararefridgerepairs.co.zw/sitemap.xml` in Google Search Console and add the website URL to the Google Business Profile and Facebook page.
 4. Verify the site in Bing Webmaster Tools (it can import from Search Console) and run `pnpm indexnow` after each deploy with new or changed pages.
-5. Optional: Vercel builds from a shallow clone, so pages whose files last changed before the most recent commits get no sitemap date (safe, but less useful). Adding the environment variable `VERCEL_DEEP_CLONE` with the value `true` in the Vercel project settings makes Vercel fetch the full history. It is a community-documented setting rather than an official one, so remove it if a build ever fails to clone.
+5. Analytics and verification (all optional, nothing loads until set). Add these under Settings, Environment Variables, then redeploy:
+   - `NEXT_PUBLIC_GA_ID`: this site's own GA4 measurement ID (`G-...`). Calls, WhatsApp and booking clicks are sent as `generate_lead` events.
+   - `NEXT_PUBLIC_GSC_VERIFICATION`: Google Search Console's HTML tag verification code (not needed if you verify the domain by DNS).
+   - `NEXT_PUBLIC_BING_VERIFICATION`: Bing Webmaster Tools' `msvalidate.01` code.
+6. Optional: Vercel builds from a shallow clone, so pages whose files last changed before the most recent commits get no sitemap date (safe, but less useful). Adding the environment variable `VERCEL_DEEP_CLONE` with the value `true` in the Vercel project settings makes Vercel fetch the full history. It is a community-documented setting rather than an official one, so remove it if a build ever fails to clone.
 
 ## Owner actions that move local rankings most
 

@@ -25,3 +25,8 @@ pnpm type-check && pnpm build && pnpm check
 - Problem guides open with a short, direct answer (`quickAnswer`), then the detail.
 - Sitemap `lastmod` comes from git (`lib/content-dates.ts`); when a new page is added, give its route the source file(s) in `lib/routes.ts`.
 - Link new pages from at least one hub and from related pages, with descriptive anchor text, so no page is an orphan.
+- One main keyword per page: check `docs/seo/keyword-map.md` before adding a page, so two pages do not target the same search. The December 2026 pass is written up in `docs/seo/seo-pass-2026-12.md`.
+- Keep titles to about 60 characters with the keyword first, and descriptions between about 130 and 158 characters (longer ones are cut at a sentence by `trimDescription`).
+- Advice guides get Article markup automatically (`article: true` in `advice.ts`); set `article: false` for a guide that is really a service page.
+- Analytics and verification come from environment variables (`NEXT_PUBLIC_GA_ID`, `NEXT_PUBLIC_GSC_VERIFICATION`, `NEXT_PUBLIC_BING_VERIFICATION`); never hard-code IDs.
+- Pages use the WebP copies of the photos (`components/pictures.tsx`); keep the JPEG originals alongside.
