@@ -1,6 +1,7 @@
 import { extraAdvicePages } from "./advice-extra"
 import { gasAdvicePages } from "./advice-gas"
 import { moreAdvicePages } from "./advice-more"
+import { seoAdvicePages } from "./advice-seo"
 import type { ContentPage } from "./model"
 
 export type AdviceRecord = ContentPage & { slug: string; shortName: string; cardText: string }
@@ -86,6 +87,8 @@ const coreAdvicePages: AdviceRecord[] = [
           { href: "/problems/fridge-not-cooling", label: "Fridge not cooling" },
           { href: "/chest-freezer-repairs", label: "Chest freezer repairs" },
           { href: "/cold-room-repairs", label: "Cold room repairs" },
+          { href: "/fridge-repair-cost-harare", label: "Fridge repair cost" },
+          { href: "/fridge-compressor-replacement-cost", label: "Compressor replacement cost" },
         ],
       },
     ],
@@ -317,6 +320,8 @@ const coreAdvicePages: AdviceRecord[] = [
           { href: "/tips", label: "Fridge care tips" },
           { href: "/fridge-repairs", label: "Fridge repairs" },
           { href: "/chest-freezer-repairs", label: "Chest freezer repairs" },
+          { href: "/how-long-does-a-fridge-last", label: "How long does a fridge last?" },
+          { href: "/fridge-repair-cost-harare", label: "Fridge repair cost" },
         ],
       },
     ],
@@ -349,10 +354,17 @@ const coreAdvicePages: AdviceRecord[] = [
   },
 ]
 
-/** Every advice guide. Each is marked as an article for structured data. */
-export const advicePages: AdviceRecord[] = [...coreAdvicePages, ...moreAdvicePages, ...extraAdvicePages, ...gasAdvicePages].map(
-  (page) => ({ ...page, article: true }),
-)
+/**
+ * Every advice guide. Guides are marked as articles for structured data,
+ * unless a page opts out (the "near me" page is a service page).
+ */
+export const advicePages: AdviceRecord[] = [
+  ...coreAdvicePages,
+  ...moreAdvicePages,
+  ...extraAdvicePages,
+  ...gasAdvicePages,
+  ...seoAdvicePages,
+].map((page) => ({ ...page, article: page.article ?? true }))
 
 export function getAdvice(slug: string) {
   return advicePages.find((page) => page.slug === slug)

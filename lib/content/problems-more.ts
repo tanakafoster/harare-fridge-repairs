@@ -233,6 +233,7 @@ export const moreProblems: ProblemRecord[] = [
       { href: "/fridge-power-surge-repairs", label: "Power surge damage repairs" },
       { href: "/protect-fridge-from-power-cuts", label: "Protecting your fridge from power cuts" },
       { href: "/fridge-repairs", label: "Fridge repairs" },
+      { href: "/fridge-on-inverter-or-solar", label: "Fridge on an inverter or solar" },
     ],
     picture: "compressor",
     pictureAlt: "Technician inspecting the start relay on a fridge compressor",

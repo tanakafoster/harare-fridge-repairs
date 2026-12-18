@@ -79,6 +79,7 @@ export const extraProblems: ProblemRecord[] = [
       { href: "/fridge-power-surge-repairs", label: "Power surge repairs" },
       { href: "/compressor-replacement", label: "Compressor replacement" },
       { href: "/24-hour-fridge-repairs", label: "24 hour fridge repairs" },
+      { href: "/fridge-guard-guide", label: "Fridge guard guide" },
     ],
     picture: "compressorTest",
     pictureAlt: "Technician testing a fridge supply and compressor after a power cut",
@@ -150,7 +151,7 @@ export const extraProblems: ProblemRecord[] = [
           "All of them, including Samsung, LG, Hisense, Bosch, Defy, Whirlpool, Haier and Midea. Each brand page explains the faults we see most on that make.",
       },
     ],
-    related: ["fridge-not-cooling", "fridge-warm-freezer-cold", "ice-build-up", "fridge-ice-maker-not-working"],
+    related: ["fridge-not-cooling", "fridge-warm-freezer-cold", "ice-build-up", "fridge-ice-maker-not-working", "fridge-beeping"],
     services: [
       { href: "/fridge-control-board-repairs", label: "Control board repairs" },
       { href: "/fridge-fan-motor-replacement", label: "Fan motor replacement" },
@@ -304,7 +305,7 @@ export const extraProblems: ProblemRecord[] = [
           "That is normal. Warm air shut inside cools, contracts and pulls the door closed for a few seconds. It means the seal is good.",
       },
     ],
-    related: ["fridge-door-seal-problems", "ice-build-up", "fridge-running-constantly", "fridge-sweating-condensation"],
+    related: ["fridge-door-seal-problems", "ice-build-up", "fridge-running-constantly", "fridge-sweating-condensation", "fridge-beeping"],
     services: [
       { href: "/fridge-door-seal-replacement", label: "Door seal replacement" },
       { href: "/french-door-fridge-repairs", label: "French door fridge repairs" },

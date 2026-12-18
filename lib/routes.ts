@@ -3,12 +3,14 @@ import { advicePages } from "@/lib/content/advice"
 import { extraAdvicePages } from "@/lib/content/advice-extra"
 import { gasAdvicePages } from "@/lib/content/advice-gas"
 import { moreAdvicePages } from "@/lib/content/advice-more"
+import { seoAdvicePages } from "@/lib/content/advice-seo"
 import { areas, regions } from "@/lib/content/areas"
 import { brands } from "@/lib/content/brands"
 import { industries, industryPath } from "@/lib/content/industries"
 import { problems } from "@/lib/content/problems"
 import { extraProblems } from "@/lib/content/problems-extra"
 import { moreProblems } from "@/lib/content/problems-more"
+import { seoProblems } from "@/lib/content/problems-seo"
 import { repairServices } from "@/lib/content/repair-services"
 import { services } from "@/lib/content/services"
 import { fridgeTypes } from "@/lib/content/types"
@@ -35,9 +37,11 @@ const moreProblemSlugs = new Set(moreProblems.map((p) => p.slug))
 const moreAdviceSlugs = new Set(moreAdvicePages.map((a) => a.slug))
 const extraAdviceSlugs = new Set(extraAdvicePages.map((a) => a.slug))
 const extraProblemSlugs = new Set(extraProblems.map((p) => p.slug))
+const seoProblemSlugs = new Set(seoProblems.map((p) => p.slug))
 const moreTypeSlugs = new Set(moreFridgeTypes.map((t) => t.slug))
 const extraTypeSlugs = new Set(extraFridgeTypes.map((t) => t.slug))
 const gasAdviceSlugs = new Set(gasAdvicePages.map((a) => a.slug))
+const seoAdviceSlugs = new Set(seoAdvicePages.map((a) => a.slug))
 const areaTemplates = ["lib/content/areas/index.ts", "lib/content/areas/seeds.ts", "app/areas/[slug]/page.tsx"]
 
 function pageFile(path: string) {
@@ -83,7 +87,7 @@ export function allRoutes(): RouteEntry[] {
       changeFrequency: "monthly" as const,
       sources: ["lib/content/industries.ts", "app/commercial-fridge-repairs/[slug]/page.tsx"],
     })),
-    { path: "/problems", priority: 0.8, changeFrequency: "monthly", sources: ["app/problems/page.tsx", "lib/content/problems.ts", "lib/content/problems-more.ts", "lib/content/problems-extra.ts"] },
+    { path: "/problems", priority: 0.8, changeFrequency: "monthly", sources: ["app/problems/page.tsx", "lib/content/problems.ts", "lib/content/problems-more.ts", "lib/content/problems-extra.ts", "lib/content/problems-seo.ts"] },
     ...problems.map((p) => ({
       path: `/problems/${p.slug}`,
       priority: 0.7,
@@ -93,7 +97,9 @@ export function allRoutes(): RouteEntry[] {
         ? ["lib/content/problems-more.ts", "lib/content/problems.ts"]
         : extraProblemSlugs.has(p.slug)
           ? ["lib/content/problems-extra.ts", "lib/content/problems.ts"]
-          : ["lib/content/problems.ts"],
+          : seoProblemSlugs.has(p.slug)
+            ? ["lib/content/problems-seo.ts", "lib/content/problems.ts"]
+            : ["lib/content/problems.ts"],
     })),
     { path: "/brands", priority: 0.8, changeFrequency: "monthly", sources: [...pageFile("/brands"), "lib/content/brands.ts"] },
     ...brands.map((b) => ({ path: `/${b.slug}`, priority: 0.6, changeFrequency: "monthly" as const, sources: ["lib/content/brands.ts"] })),
@@ -120,7 +126,9 @@ export function allRoutes(): RouteEntry[] {
             ? "lib/content/advice-extra.ts"
             : gasAdviceSlugs.has(a.slug)
               ? "lib/content/advice-gas.ts"
-              : "lib/content/advice.ts",
+              : seoAdviceSlugs.has(a.slug)
+                ? "lib/content/advice-seo.ts"
+                : "lib/content/advice.ts",
       ],
     })),
     { path: "/about", priority: 0.6, changeFrequency: "yearly", sources: pageFile("/about") },
@@ -128,7 +136,7 @@ export function allRoutes(): RouteEntry[] {
     { path: "/book-a-repair", priority: 0.8, changeFrequency: "yearly", sources: pageFile("/book-a-repair") },
     { path: "/faq", priority: 0.7, changeFrequency: "monthly", sources: [...pageFile("/faq"), "lib/content/faqs.ts"] },
     { path: "/reviews", priority: 0.6, changeFrequency: "monthly", sources: pageFile("/reviews") },
-    { path: "/tips", priority: 0.6, changeFrequency: "monthly", sources: [...pageFile("/tips"), "lib/content/advice.ts"] },
+    { path: "/tips", priority: 0.6, changeFrequency: "monthly", sources: [...pageFile("/tips"), "lib/content/advice.ts", "lib/content/advice-seo.ts"] },
     { path: "/privacy-policy", priority: 0.2, changeFrequency: "yearly", sources: pageFile("/privacy-policy") },
     { path: "/terms", priority: 0.2, changeFrequency: "yearly", sources: pageFile("/terms") },
   ]

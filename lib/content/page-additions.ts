@@ -435,3 +435,79 @@ export function withAdditions(sections: ContentSection[], additions: ContentSect
   while (index > 0 && (sections[index - 1].kind === "chips" || sections[index - 1].kind === "cards")) index -= 1
   return [...sections.slice(0, index), ...additions, ...sections.slice(index)]
 }
+
+/* -------------------------------------------------------------------- */
+/* Links to the guides added in the December 2026 SEO pass               */
+/* -------------------------------------------------------------------- */
+
+function guideChips(items: { href: string; label: string }[]): ContentSection {
+  return { kind: "chips", heading: "Helpful guides", items }
+}
+
+const typeGuideLinks: Record<string, ContentSection[]> = {
+  "chest-freezer-repairs": [
+    guideChips([
+      { href: "/chest-freezer-vs-upright-freezer", label: "Chest freezer vs upright freezer" },
+      { href: "/fridge-guard-guide", label: "Fridge guard guide" },
+      { href: "/fridge-on-inverter-or-solar", label: "Running a freezer on an inverter or solar" },
+    ]),
+  ],
+  "upright-freezer-repairs": [
+    guideChips([
+      { href: "/chest-freezer-vs-upright-freezer", label: "Chest freezer vs upright freezer" },
+      { href: "/fridge-electricity-use", label: "How much electricity a freezer uses" },
+    ]),
+  ],
+  "solar-fridge-repairs": [
+    guideChips([
+      { href: "/fridge-on-inverter-or-solar", label: "Running a mains fridge on an inverter or solar" },
+      { href: "/fridge-electricity-use", label: "How much electricity a fridge uses" },
+    ]),
+  ],
+  "inverter-fridge-repairs": [
+    guideChips([
+      { href: "/fridge-on-inverter-or-solar", label: "Running a fridge on an inverter or solar" },
+      { href: "/fridge-guard-guide", label: "Fridge guard guide" },
+      { href: "/fridge-electricity-use", label: "How much electricity a fridge uses" },
+    ]),
+  ],
+}
+
+const serviceGuideLinks: Record<string, ContentSection[]> = {
+  "fridge-repairs": [
+    guideChips([
+      { href: "/fridge-repairs-near-me", label: "Fridge repairs near me" },
+      { href: "/fridge-repair-cost-harare", label: "What a fridge repair costs" },
+      { href: "/how-long-does-a-fridge-last", label: "How long does a fridge last?" },
+    ]),
+  ],
+  "freezer-repairs": [
+    guideChips([
+      { href: "/chest-freezer-vs-upright-freezer", label: "Chest freezer vs upright freezer" },
+      { href: "/fridge-repair-cost-harare", label: "What a repair costs" },
+    ]),
+  ],
+  "compressor-replacement": [
+    guideChips([
+      { href: "/fridge-compressor-replacement-cost", label: "Compressor replacement cost" },
+      { href: "/fridge-guard-guide", label: "Protect the new compressor with a fridge guard" },
+    ]),
+  ],
+  "fridge-power-surge-repairs": [
+    guideChips([
+      { href: "/fridge-guard-guide", label: "Fridge guard guide" },
+      { href: "/fridge-on-inverter-or-solar", label: "Running a fridge on an inverter or solar" },
+    ]),
+  ],
+  "fridge-servicing": [
+    guideChips([
+      { href: "/how-long-does-a-fridge-last", label: "How long does a fridge last?" },
+      { href: "/fridge-electricity-use", label: "How much electricity a fridge uses" },
+    ]),
+  ],
+}
+
+// Added to the maps above rather than written into them, so the earlier
+// sections of each page stay exactly as they were.
+for (const [slug, sections] of Object.entries(typeGuideLinks)) typeAdditions[slug] = [...(typeAdditions[slug] ?? []), ...sections]
+for (const [slug, sections] of Object.entries(serviceGuideLinks)) serviceAdditions[slug] = [...(serviceAdditions[slug] ?? []), ...sections]

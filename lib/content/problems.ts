@@ -4,6 +4,7 @@ import { rotate } from "@/lib/utils"
 import { problemAdditions, withAdditions } from "./page-additions"
 import { extraProblems } from "./problems-extra"
 import { moreProblems } from "./problems-more"
+import { seoProblems } from "./problems-seo"
 
 export type ProblemRecord = {
   slug: string
@@ -393,7 +394,7 @@ const coreProblems: ProblemRecord[] = [
           "Yes, especially on an electronic fridge. A good surge protector or a voltage protection plug costs a fraction of a control board and we can fit one during the visit.",
       },
     ],
-    related: ["fridge-compressor-problems", "fridge-making-noise", "fridge-not-cooling", "fridge-running-constantly", "fridge-tripping-power", "fridge-guard-red-light"],
+    related: ["fridge-compressor-problems", "fridge-making-noise", "fridge-not-cooling", "fridge-running-constantly", "fridge-tripping-power", "fridge-guard-red-light", "fridge-light-not-working"],
     services: [
       { href: "/fridge-repairs", label: "Fridge repairs" },
       { href: "/compressor-replacement", label: "Compressor replacement" },
@@ -630,6 +631,7 @@ const coreProblems: ProblemRecord[] = [
       { href: "/fridge-regassing", label: "Fridge regassing" },
       { href: "/fridge-repair-or-replace", label: "Repair or replace?" },
       { href: "/fridge-power-surge-repairs", label: "Power surge damage repairs" },
+      { href: "/fridge-compressor-replacement-cost", label: "Compressor replacement cost" },
     ],
     picture: "compressor",
     pictureAlt: "Technician connecting gauges to test a fridge compressor",
@@ -705,6 +707,7 @@ const coreProblems: ProblemRecord[] = [
       { href: "/tips", label: "Fridge care tips" },
       { href: "/fridge-door-seal-replacement", label: "Door seal replacement" },
       { href: "/fridge-servicing", label: "Fridge servicing" },
+      { href: "/fridge-electricity-use", label: "How much electricity a fridge uses" },
     ],
     picture: "condenser",
     pictureAlt: "Technician working at the back of a fridge that runs constantly",
@@ -771,7 +774,7 @@ const coreProblems: ProblemRecord[] = [
           "Because it makes the fridge run continuously, which costs electricity and shortens the compressor's life. A gasket is one of the cheapest repairs a fridge can have and one of the most worthwhile.",
       },
     ],
-    related: ["ice-build-up", "fridge-running-constantly", "fridge-leaking-water", "fridge-not-cooling", "fridge-bad-smell", "fridge-door-not-closing"],
+    related: ["ice-build-up", "fridge-running-constantly", "fridge-leaking-water", "fridge-not-cooling", "fridge-bad-smell", "fridge-door-not-closing", "fridge-beeping"],
     services: [
       { href: "/fridge-repairs", label: "Fridge repairs" },
       { href: "/chest-freezer-repairs", label: "Chest freezer repairs" },
@@ -784,7 +787,7 @@ const coreProblems: ProblemRecord[] = [
   },
 ]
 
-export const problems: ProblemRecord[] = [...coreProblems, ...moreProblems, ...extraProblems]
+export const problems: ProblemRecord[] = [...coreProblems, ...moreProblems, ...extraProblems, ...seoProblems]
 
 export function getProblem(slug: string) {
   return problems.find((problem) => problem.slug === slug)

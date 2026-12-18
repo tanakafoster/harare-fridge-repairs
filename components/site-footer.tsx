@@ -32,6 +32,7 @@ const areaLinks = [
   { href: "/areas/harare-south", label: "Harare South" },
   { href: "/areas/harare-east", label: "Harare East" },
   { href: "/areas/harare-west", label: "Harare West" },
+  { href: "/fridge-repairs-near-me", label: "Fridge repairs near me" },
   { href: "/problems", label: "Fridge problems" },
   { href: "/brands", label: "Brands we repair" },
 ]
@@ -44,7 +45,9 @@ const companyLinks = [
   { href: "/faq", label: "FAQ" },
   { href: "/tips", label: "Fridge care tips" },
   { href: "/fridge-regassing-cost-harare", label: "Regassing cost" },
+  { href: "/fridge-repair-cost-harare", label: "Repair costs" },
   { href: "/protect-fridge-from-power-cuts", label: "Power cut advice" },
+  { href: "/fridge-guard-guide", label: "Fridge guard guide" },
 ]
 
 function FooterList({ heading, links }: { heading: string; links: { href: string; label: string }[] }) {
